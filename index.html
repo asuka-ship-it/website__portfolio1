@@ -769,6 +769,7 @@
       <li><a href="#experience" data-page="experience" onclick="showHomeSection('experience', this); return false;">Experience</a></li>
       <li><a href="#about" data-page="about" onclick="showHomeSection('about', this); return false;">About Me</a></li>
       <li><a href="#workflows" data-page="workflows" onclick="showPage('workflows', this); return false;">Case Studies</a></li>
+      <li><a href="#agents" data-page="agents" onclick="showPage('agents', this); return false;">AI Agents</a></li>
       <li><a href="#walkthrough" data-page="walkthrough" onclick="showPage('walkthrough', this); return false;">Walkthrough</a></li>
     </ul>
   </div>
@@ -781,15 +782,17 @@
     <h1 class="headline">I turn manual GTM work into <em>reliable revenue systems.</em></h1>
     <p class="hero-sub">Most outbound breaks on <strong>bad data, not bad copy</strong>. I find where the list falls apart (missing emails, dead domains, contacts nobody verified) and build the enrichment and verification layers that stop it, so the sequencer only ever sees records worth sending to. Sourcing runs through <strong>AI Ark</strong>; Clay handles enrichment and verification.</p>
     <div class="hero-cta">
+      <a href="#agents" onclick="showPage('agents'); return false;" class="btn btn-primary">See my AI agents &rarr;</a>
       <a href="#workflows" onclick="showPage('workflows'); return false;" class="btn btn-primary">See how I build one →</a>
       <a href="#introduction" class="btn btn-ghost">Watch my introduction</a>
       <a href="https://www.linkedin.com/in/lyba-nadeem-gtme/" target="_blank" rel="noopener" class="btn btn-ghost">Connect on LinkedIn</a>
+      <a href="https://github.com/asuka-ship-it/gtm-engineering-portfolio" target="_blank" rel="noopener" class="btn btn-ghost">GitHub &nearr;</a>
     </div>
 
     <div class="hero-metrics" aria-label="Portfolio evidence at a glance">
       <div class="hero-metric"><strong>4</strong><span>Outbound campaigns operated</span></div>
       <div class="hero-metric"><strong>~11K</strong><span>Contacts reached</span></div>
-      <div class="hero-metric"><strong>34</strong><span>Positive responses</span></div>
+      <div class="hero-metric"><strong>34</strong><span>Meetings booked</span></div>
     </div>
 
     <div class="waterfall" aria-label="Three source-to-sequence workflows">
@@ -823,18 +826,91 @@
   </div>
 </header>
 
+<section id="work">
+  <div class="wrap">
+    <div class="section-tag">// 01 / Selected work</div>
+    <h2 class="section-title">Three builds, each with its numbers.</h2>
+    <p class="section-lead">Each case study opens onto the full build: the results first, then how it was put together and what it was built with.</p>
+    <div class="case-list">
+      <a class="case-tile case-tile--featured" href="#case-06" onclick="showPage('case-06'); return false;">
+        <div class="case-tile-shot"><img src="assets/screens/gratefully-campaign-results.png" alt="Campaign results by sequence" loading="lazy"></div>
+        <div class="case-tile-body">
+          <div class="case-tile-num">CASE STUDY / 01 &middot; LATEST</div>
+          <h3 class="case-tile-title">Gratefully: nonprofit outbound, list to reply</h3>
+          <p class="case-tile-sub">Raw export to triaged replies: five filters, per-contact copy across three angles, and an agent that sorts what comes back.</p>
+          <ul class="case-tile-kpis">
+            <li><strong>~11K</strong><span>Contacts reached</span></li>
+            <li><strong>~32K</strong><span>Emails sent</span></li>
+            <li><strong>34</strong><span>Meetings booked</span></li>
+          </ul>
+          <span class="case-tile-go">Read the build &rarr;</span>
+        </div>
+      </a>
+      <a class="case-tile" href="#case-07" onclick="showPage('case-07'); return false;">
+        <div class="case-tile-body">
+          <div class="case-tile-num">CASE STUDY / 02 &middot; CODE ON GITHUB</div>
+          <h3 class="case-tile-title">Signal-based account list</h3>
+          <p class="case-tile-sub">Wedding venues with public complaints about slow replies</p>
+          <ul class="case-tile-kpis">
+            <li><strong>1,175</strong><span>Venues screened</span></li>
+            <li><strong>118</strong><span>Showing the signal</span></li>
+            <li><strong>34</strong><span>Verified decision makers</span></li>
+          </ul>
+          <span class="case-tile-go">Read the build &rarr;</span>
+        </div>
+      </a>
+      
+      <a class="case-tile" href="#case-03" onclick="showPage('case-03'); return false;">
+        <div class="case-tile-shot"><img src="assets/screens/caffinity-waterfall-table-layers-1-to-3.jpg" alt="Caffinity waterfall table" loading="lazy"></div>
+        <div class="case-tile-body">
+          <div class="case-tile-num">CASE STUDY / 03</div>
+          <h3 class="case-tile-title">Caffinity: 6-layer email waterfall</h3>
+          <p class="case-tile-sub">Never stop at &ldquo;no email found&rdquo;</p>
+          <ul class="case-tile-kpis">
+            <li><strong>46</strong><span>Contacts in table</span></li>
+            <li><strong>6</strong><span>Find + verify layers</span></li>
+            <li><strong>29</strong><span>Data columns</span></li>
+          </ul>
+          <span class="case-tile-go">Read the build &rarr;</span>
+        </div>
+      </a>
+      
+    </div>
+  </div>
+</section>
+
 <section id="experience" class="experience-section" aria-labelledby="experience-title">
   <div class="wrap">
-    <div class="section-tag">// 01 / Applied experience</div>
+    <div class="section-tag">// 02 / Applied experience</div>
     <h2 class="section-title" id="experience-title">Built and operated outbound campaigns end to end.</h2>
     <p class="section-lead">Hands-on freelance work covering campaign strategy, data operations, Clay enrichment, three-touch email copy, and outbound execution.</p>
+    <article class="experience-card" style="margin-bottom:20px;">
+      <div class="experience-top">
+        <div>
+          <h3 class="experience-role">Fractional GTM Engineer &middot; Pipebuilder</h3>
+          <p class="experience-summary">Three-month remote contract building outbound pipeline, from prospect data to sending.</p>
+        </div>
+        <div class="experience-date">Nov 2026 - Present</div>
+      </div>
+      <div class="experience-scope">
+        <div class="scope-item"><span class="scope-label">01 / Data</span><p>Sourced prospect data in AI Ark and enriched it in Clay.</p></div>
+        <div class="scope-item"><span class="scope-label">02 / Copy</span><p>Wrote the email copy using custom Claude skills.</p></div>
+        <div class="scope-item"><span class="scope-label">03 / Pipeline</span><p>Built and audited the full pipeline, with 6 mailboxes per campaign.</p></div>
+      </div>
+      <div class="experience-results" aria-label="Pipebuilder results">
+        <div class="experience-result"><strong>2</strong><span>Campaigns launched</span></div>
+        <div class="experience-result"><strong>1,000+</strong><span>Prospects</span></div>
+        <div class="experience-result"><strong>3,000+</strong><span>Emails sent</span></div>
+        <div class="experience-result"><strong>~100</strong><span>Replies, incl. automated</span></div>
+      </div>
+    </article>
     <article class="experience-card">
       <div class="experience-top">
         <div>
           <h3 class="experience-role">Freelance GTM Automation · Gratefully</h3>
           <p class="experience-summary">Built and operated the outbound system for Gratefully, a nonprofit-sector product, from ICP definition and AI Ark data enrichment through Claude Code personalization, Instantly campaign execution, and AI-assisted positive-reply routing into Slack.</p>
         </div>
-        <div class="experience-date">May 2026 - Jun 2026</div>
+        <div class="experience-date">Apr 2026 - Jul 2026</div>
       </div>
       <div class="experience-scope">
         <div class="scope-item"><span class="scope-label">01 / Strategy</span><p>Defined the ICP for the nonprofit market and scoped founder, co-founder, and relevant decision-maker profiles for each campaign.</p></div>
@@ -847,7 +923,25 @@
         <div class="experience-result"><strong>~11K</strong><span>Contacts reached</span></div>
         <div class="experience-result"><strong>~32K</strong><span>Emails sent</span></div>
         <div class="experience-result"><strong>~200</strong><span>Human replies</span></div>
-        <div class="experience-result"><strong>34</strong><span>Positive responses</span></div>
+        <div class="experience-result"><strong>34</strong><span>Meetings booked</span></div>
+      </div>
+    </article>
+    <article class="experience-card" style="margin-top:20px;">
+      <div class="experience-top">
+        <div>
+          <h3 class="experience-role">Business Development Manager → Project Manager · Infiniti Software</h3>
+          <p class="experience-summary">Client-facing sales work alongside technical project management: joining warm client meetings, cold calling and business development.</p>
+        </div>
+        <div class="experience-date">Mar 2025 - Present</div>
+      </div>
+      <div class="experience-scope">
+        <div class="scope-item"><span class="scope-label">01 / Warm meetings</span><p>Joined inbound client meetings in an SDR role when a client came asking for a development team.</p></div>
+        <div class="scope-item"><span class="scope-label">02 / Cold calling</span><p>Made 100+ cold calls, handled rejections and turned cold contacts into warm leads.</p></div>
+        <div class="scope-item"><span class="scope-label">03 / Delivery</span><p>Carried booked opportunities into projects as the Technical Project Manager.</p></div>
+      </div>
+      <div class="experience-results" aria-label="Sales experience">
+        <div class="experience-result"><strong>100+</strong><span>Cold calls made</span></div>
+        <div class="experience-result"><strong>7</strong><span>Months as BDM</span></div>
       </div>
     </article>
   </div>
@@ -856,7 +950,7 @@
 <section id="introduction" class="intro-video-section" aria-labelledby="introduction-title">
   <div class="wrap intro-video-grid">
     <div class="intro-video-copy">
-      <div class="section-tag">// 02 / A quick introduction</div>
+      <div class="section-tag">// 03 / A quick introduction</div>
       <h2 class="section-title" id="introduction-title">Meet the operator behind the systems.</h2>
       <p class="section-lead">A short introduction to who I am, the experience behind my GTM work, and the way I approach building practical outbound systems.</p>
       <div class="intro-video-note">Personal introduction on Loom</div>
@@ -872,7 +966,7 @@
 
 <section id="about" class="about-section">
   <div class="wrap">
-    <div class="section-tag">// 03 / The operator</div>
+    <div class="section-tag">// 04 / The operator</div>
     <h2 class="section-title">Project-management discipline, applied to GTM systems.</h2>
     <div class="about-grid">
       <div class="about-copy">
@@ -887,127 +981,15 @@
   </div>
 </section>
 
-<section id="work">
-  <div class="wrap">
-    <div class="section-tag">// 04 / Selected work</div>
-    <h2 class="section-title">Five builds. Every one with its numbers attached.</h2>
-    <p class="section-lead">Each case study opens onto the full build: the results first, then how it was put together and what it was built with.</p>
-    <div class="case-list">
-      <a class="case-tile case-tile--featured" href="#case-06" onclick="showPage('case-06'); return false;">
-        <div class="case-tile-shot"><img src="assets/screens/gratefully-campaign-results.png" alt="Campaign results by sequence" loading="lazy"></div>
-        <div class="case-tile-body">
-          <div class="case-tile-num">CASE STUDY / 01 &middot; LATEST</div>
-          <h3 class="case-tile-title">Gratefully: nonprofit outbound, list to reply</h3>
-          <p class="case-tile-sub">Raw export to triaged replies: five filters, per-contact copy across three angles, and an agent that sorts what comes back.</p>
-          <ul class="case-tile-kpis">
-            <li><strong>~11K</strong><span>Contacts reached</span></li>
-            <li><strong>~32K</strong><span>Emails sent</span></li>
-            <li><strong>34</strong><span>Positive replies</span></li>
-          </ul>
-          <span class="case-tile-go">Read the build &rarr;</span>
-        </div>
-      </a>
-      <a class="case-tile" href="#case-01" onclick="showPage('case-01'); return false;">
-        <div class="case-tile-shot"><img src="assets/screens/lead-scraper-pipeline-gate.png" alt="Diagram: the seven-stage Lead Scraper pipeline, and why the verification gate exists" loading="lazy"></div>
-        <div class="case-tile-body">
-          <div class="case-tile-num">CASE STUDY / 02</div>
-          <h3 class="case-tile-title">GTM Lead Scraper</h3>
-          <p class="case-tile-sub">A self-directed outbound pipeline built on live hiring signals</p>
-          <ul class="case-tile-kpis">
-            <li><strong>7</strong><span>Pipeline stages</span></li>
-            <li><strong>4</strong><span>Real bugs found &amp; fixed</span></li>
-            <li><strong>$0.58</strong><span>Total cost, first full run</span></li>
-          </ul>
-          <span class="case-tile-go">Read the build &rarr;</span>
-        </div>
-      </a>
-      <a class="case-tile" href="#case-02" onclick="showPage('case-02'); return false;">
-        <div class="case-tile-shot"><img src="assets/screens/signal-list-table-with-free-formula-score-column-and.jpg" alt="Signal_List table scored by formula" loading="lazy"></div>
-        <div class="case-tile-body">
-          <div class="case-tile-num">CASE STUDY / 03</div>
-          <h3 class="case-tile-title">GTM Signal Stack</h3>
-          <p class="case-tile-sub">Scored sourcing, not scraped lists</p>
-          <ul class="case-tile-kpis">
-            <li><strong>50</strong><span>Companies scored, zero cost</span></li>
-            <li><strong>5</strong><span>AI Ark-enriched, real firmographics</span></li>
-            <li><strong>7</strong><span>Fully personalized, verified contacts</span></li>
-          </ul>
-          <span class="case-tile-go">Read the build &rarr;</span>
-        </div>
-      </a>
-      <a class="case-tile" href="#case-03" onclick="showPage('case-03'); return false;">
-        <div class="case-tile-shot"><img src="assets/screens/caffinity-waterfall-table-layers-1-to-3.jpg" alt="Caffinity waterfall table" loading="lazy"></div>
-        <div class="case-tile-body">
-          <div class="case-tile-num">CASE STUDY / 04</div>
-          <h3 class="case-tile-title">Caffinity: 6-layer email waterfall</h3>
-          <p class="case-tile-sub">Never stop at &ldquo;no email found&rdquo;</p>
-          <ul class="case-tile-kpis">
-            <li><strong>46</strong><span>Contacts in table</span></li>
-            <li><strong>6</strong><span>Find + verify layers</span></li>
-            <li><strong>29</strong><span>Data columns</span></li>
-          </ul>
-          <span class="case-tile-go">Read the build &rarr;</span>
-        </div>
-      </a>
-      <a class="case-tile" href="#case-05" onclick="showPage('case-05'); return false;">
-        <div class="case-tile-shot"><img src="assets/screens/rivi-table-with-personalized-email-fields-ready-to-s.jpg" alt="Rivi table with personalized email fields" loading="lazy"></div>
-        <div class="case-tile-body">
-          <div class="case-tile-num">CASE STUDY / 05</div>
-          <h3 class="case-tile-title">Rivi: fully personalized email</h3>
-          <p class="case-tile-sub">The last mile: ready to send, not ready to edit</p>
-          <ul class="case-tile-kpis">
-            <li><strong>72</strong><span>Contacts in table</span></li>
-            <li><strong>100%</strong><span>Work emails found</span></li>
-            <li><strong>3</strong><span>Personalized fields per lead</span></li>
-          </ul>
-          <span class="case-tile-go">Read the build &rarr;</span>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
 
-<section id="engineering" class="engineering-section" aria-labelledby="engineering-title">
-  <div class="wrap">
-    <div class="section-tag">// 05 / Production mindset</div>
-    <div class="engineering-head">
-      <h2 class="section-title" id="engineering-title">The workflow is only useful if it survives imperfect data.</h2>
-      <p class="section-lead">These are the controls I use to evaluate a GTM system before handoff. They make the difference between a demo that runs once and an operation a team can trust.</p>
-    </div>
-    <div class="control-grid">
-      <article class="control-card">
-        <div class="control-icon">01</div>
-        <h3 class="control-title">Validate inputs</h3>
-        <p class="control-desc">Normalize required fields and catch missing or duplicate records before spending enrichment credits.</p>
-      </article>
-      <article class="control-card">
-        <div class="control-icon">02</div>
-        <h3 class="control-title">Route failures</h3>
-        <p class="control-desc">Call the next provider only after a miss, reject invalid emails, and preserve an explicit exhausted state.</p>
-      </article>
-      <article class="control-card">
-        <div class="control-icon">03</div>
-        <h3 class="control-title">Gate AI output</h3>
-        <p class="control-desc">Generate structured fields, check for missing context, and keep weak personalization out of activation.</p>
-      </article>
-      <article class="control-card">
-        <div class="control-icon">04</div>
-        <h3 class="control-title">Control handoff</h3>
-        <p class="control-desc">Map clean fields into the CRM first, then launch only records that meet data and sending requirements.</p>
-      </article>
-    </div>
-    <div class="engineering-note">
-      <strong>Production test</strong>
-      <p>I ask what happens when a provider returns nothing, an API times out, a record already exists, or an AI field is low-confidence. Those paths get designed before scale, not discovered during a live campaign. The find-and-verify waterfall built on these controls ran six layers across 46 contacts and returned a single verified email column.</p>
-    </div>
-  </div>
-</section>
+
+
 
 <section id="walkthrough-preview" class="walkthrough-preview-section">
   <div class="wrap">
     <div class="walkthrough-editorial">
       <aside class="walkthrough-preview-head">
-        <div class="section-tag">// 06 / Behind the build</div>
+        <div class="section-tag">// 05 / Behind the build</div>
         <h2 class="section-title">See the logic.<span>Follow<br>the build.</span></h2>
         <div class="walkthrough-preview-intro">
           <p>Not a polished final-table reveal. These are working notes on how the enrichment structure, fallback logic, and automation were actually assembled.</p>
@@ -1090,7 +1072,7 @@
       <a href="#home" onclick="showPage('home'); return false;" class="page-nav-back">&larr; Back to home</a>
       <div class="eyebrow">CASE STUDIES</div>
       <h1 class="page-title">Real builds behind the source-to-sequence system.</h1>
-      <p class="page-sub">Five independent builds. Open any one for the results, the build steps and the tools behind it.</p>
+      <p class="page-sub">Three builds. Open any one for the results, the build steps and the tools behind it.</p>
     </div>
   </header>
   <section>
@@ -1105,43 +1087,29 @@
           <ul class="case-tile-kpis">
             <li><strong>~11K</strong><span>Contacts reached</span></li>
             <li><strong>~32K</strong><span>Emails sent</span></li>
-            <li><strong>34</strong><span>Positive replies</span></li>
+            <li><strong>34</strong><span>Meetings booked</span></li>
           </ul>
           <span class="case-tile-go">Read the build &rarr;</span>
         </div>
       </a>
-      <a class="case-tile" href="#case-01" onclick="showPage('case-01'); return false;">
-        <div class="case-tile-shot"><img src="assets/screens/lead-scraper-pipeline-gate.png" alt="Diagram: the seven-stage Lead Scraper pipeline, and why the verification gate exists" loading="lazy"></div>
+      <a class="case-tile" href="#case-07" onclick="showPage('case-07'); return false;">
         <div class="case-tile-body">
-          <div class="case-tile-num">CASE STUDY / 02</div>
-          <h3 class="case-tile-title">GTM Lead Scraper</h3>
-          <p class="case-tile-sub">A self-directed outbound pipeline built on live hiring signals</p>
+          <div class="case-tile-num">CASE STUDY / 02 &middot; CODE ON GITHUB</div>
+          <h3 class="case-tile-title">Signal-based account list</h3>
+          <p class="case-tile-sub">Wedding venues with public complaints about slow replies</p>
           <ul class="case-tile-kpis">
-            <li><strong>7</strong><span>Pipeline stages</span></li>
-            <li><strong>4</strong><span>Real bugs found &amp; fixed</span></li>
-            <li><strong>$0.58</strong><span>Total cost, first full run</span></li>
+            <li><strong>1,175</strong><span>Venues screened</span></li>
+            <li><strong>118</strong><span>Showing the signal</span></li>
+            <li><strong>34</strong><span>Verified decision makers</span></li>
           </ul>
           <span class="case-tile-go">Read the build &rarr;</span>
         </div>
       </a>
-      <a class="case-tile" href="#case-02" onclick="showPage('case-02'); return false;">
-        <div class="case-tile-shot"><img src="assets/screens/signal-list-table-with-free-formula-score-column-and.jpg" alt="Signal_List table scored by formula" loading="lazy"></div>
-        <div class="case-tile-body">
-          <div class="case-tile-num">CASE STUDY / 03</div>
-          <h3 class="case-tile-title">GTM Signal Stack</h3>
-          <p class="case-tile-sub">Scored sourcing, not scraped lists</p>
-          <ul class="case-tile-kpis">
-            <li><strong>50</strong><span>Companies scored, zero cost</span></li>
-            <li><strong>5</strong><span>AI Ark-enriched, real firmographics</span></li>
-            <li><strong>7</strong><span>Fully personalized, verified contacts</span></li>
-          </ul>
-          <span class="case-tile-go">Read the build &rarr;</span>
-        </div>
-      </a>
+      
       <a class="case-tile" href="#case-03" onclick="showPage('case-03'); return false;">
         <div class="case-tile-shot"><img src="assets/screens/caffinity-waterfall-table-layers-1-to-3.jpg" alt="Caffinity waterfall table" loading="lazy"></div>
         <div class="case-tile-body">
-          <div class="case-tile-num">CASE STUDY / 04</div>
+          <div class="case-tile-num">CASE STUDY / 03</div>
           <h3 class="case-tile-title">Caffinity: 6-layer email waterfall</h3>
           <p class="case-tile-sub">Never stop at &ldquo;no email found&rdquo;</p>
           <ul class="case-tile-kpis">
@@ -1152,20 +1120,7 @@
           <span class="case-tile-go">Read the build &rarr;</span>
         </div>
       </a>
-      <a class="case-tile" href="#case-05" onclick="showPage('case-05'); return false;">
-        <div class="case-tile-shot"><img src="assets/screens/rivi-table-with-personalized-email-fields-ready-to-s.jpg" alt="Rivi table with personalized email fields" loading="lazy"></div>
-        <div class="case-tile-body">
-          <div class="case-tile-num">CASE STUDY / 05</div>
-          <h3 class="case-tile-title">Rivi: fully personalized email</h3>
-          <p class="case-tile-sub">The last mile: ready to send, not ready to edit</p>
-          <ul class="case-tile-kpis">
-            <li><strong>72</strong><span>Contacts in table</span></li>
-            <li><strong>100%</strong><span>Work emails found</span></li>
-            <li><strong>3</strong><span>Personalized fields per lead</span></li>
-          </ul>
-          <span class="case-tile-go">Read the build &rarr;</span>
-        </div>
-      </a>
+      
     </div>
     </div>
   </section>
@@ -1185,7 +1140,7 @@
       <div class="kpi-band" aria-label="Results at a glance">
         <div class="kpi"><strong>~11K</strong><span>Contacts reached</span></div>
         <div class="kpi"><strong>~32K</strong><span>Emails sent</span></div>
-        <div class="kpi"><strong>34</strong><span>Positive replies</span></div>
+        <div class="kpi"><strong>34</strong><span>Meetings booked</span></div>
       </div>
       <div class="case-detail-grid">
         <div class="case-detail-main">
@@ -1202,7 +1157,7 @@
             <li>Generated the subject and body straight into the export as <code>subject_1</code> and <code>email_1</code> columns, so the file imports into Instantly or Smartlead without hand-editing.</li>
             <li>Built a reply-triage agent in n8n that classifies every reply as POSITIVE, NEGATIVE, REFERRAL, LATER, AUTO_REPLY or NEUTRAL.</li>
             <li>Routed positives to Slack for a same-day response; everything else logs to a sheet, and negatives are flagged DO NOT CONTACT so they cannot re-enter a sequence.</li>
-            <li>Ran four three-touch campaigns: about 11K contacts, about 32K emails, about 200 human replies, 34 positive, bounce rate under 0.5%.</li>
+            <li>Ran four three-touch campaigns: about 11K contacts, about 32K emails, about 200 human replies, 34 meetings booked, bounce rate under 0.5%.</li>
             <li>17 of the 34 positive replies came from a redirect campaign that re-contacted people who had already sent an out-of-office or neutral reply; the other 17 came from fresh outreach.</li>
             <li>Kept every sample recipient shown here fictional, so the build can be published without exposing a single real prospect.</li>
           </ul>
@@ -1331,126 +1286,44 @@ Muddsar</div>
   </section>
 </div>
 
-<div class="page" id="page-case-01">
+<div class="page" id="page-case-07">
   <header class="page-head">
     <div class="wrap">
       <a href="#workflows" onclick="showPage('workflows'); return false;" class="page-nav-back">&larr; All case studies</a>
-      <div class="eyebrow">CASE STUDY / 02 &middot; HIRING-SIGNAL LEAD SCRAPER</div>
-      <h1 class="page-title">GTM Lead Scraper</h1>
-      <p class="page-sub">A company actively hiring for a GTM or RevOps role is a live buying signal, the same logic sales teams use to spot warm accounts. This pipeline scrapes live job postings for a target role, scores every result by fit, verifies who to actually contact, and drafts personalized outreach.</p>
+      <div class="eyebrow">CASE STUDY / 02 &middot; SIGNAL &rarr; SCORE &rarr; VERIFY</div>
+      <h1 class="page-title">Signal-based account list</h1>
+      <p class="page-sub">Which Texas wedding venues are likely to need faster inquiry replies? The signal is a public review from the last 12 months, 3 stars or lower, about slow or missing replies.</p>
     </div>
   </header>
   <section>
     <div class="wrap" style="padding-bottom:72px;">
       <div class="kpi-band" aria-label="Results at a glance">
-        <div class="kpi"><strong>7</strong><span>Pipeline stages</span></div>
-        <div class="kpi"><strong>4</strong><span>Real bugs found &amp; fixed</span></div>
-        <div class="kpi"><strong>$0.58</strong><span>Total cost, first full run</span></div>
+        <div class="kpi"><strong>1,175</strong><span>Venues screened</span></div>
+        <div class="kpi"><strong>118</strong><span>Showing the signal</span></div>
+        <div class="kpi"><strong>34</strong><span>Verified decision makers</span></div>
       </div>
       <div class="case-detail-grid">
         <div class="case-detail-main">
           <h2 class="case-h2">How I built it</h2>
           <ul class="case-bullets">
-            <li>Scraped live job postings for a target role using Apify Actors.</li>
-            <li>Scored every result against an auditable rubric before spending a single credit.</li>
-            <li>Enriched only the companies that were missing a contact.</li>
-            <li>Tested the enrichment Actor on 18 of them: it returned 6 &ldquo;contacts,&rdquo; but manual review found only 2 were real people.</li>
-            <li>Found the tool had flagged every guessed email as verified, including obvious fakes. Its check only proved the domain had a working mail server, not that the person&rsquo;s inbox existed.</li>
-            <li>Wrote a deterministic filter that rejects fake contacts: job-board links, generic role labels, name-equals-company.</li>
-            <li>Ran a second, independent email verifier, catching a 67% false-positive rate the enrichment tool&rsquo;s own &ldquo;verified&rdquo; label had missed.</li>
-            <li>Packaged the result as a reusable Claude Code skill and a public GitHub repo, with known limitations documented rather than glossed over.</li>
+            <li>Pulled venues from Google Maps and their recent reviews, then detected and tiered the signal.</li>
+            <li>Qualified 93 independent venues and scored each one out of 100 with a visible breakdown.</li>
+            <li>Found a decision maker and verified the email separately from the tool that found it.</li>
+            <li>Drafted one email per account. Drafts only; nothing has been sent.</li>
+            <li>Hiring posts proved useless for venues, so I switched the signal to review complaints.</li>
+            <li>Early rules matched refunds and staff disputes, so I tightened the exclusions.</li>
+            <li>The target was 50 accounts. Only 34 had a reachable decision maker, so the list stayed at 34.</li>
           </ul>
         </div>
         <aside class="case-detail-side">
           <h2 class="case-h2">Tools involved</h2>
           <ul class="tool-bullets">
-            <li><strong>Apify Actors</strong><span>Scraping live job postings from the target boards.</span></li>
-            <li><strong>Custom Python</strong><span>The scoring rubric and the contact/email verification logic.</span></li>
-            <li><strong>Claude Code</strong><span>Packaged the finished pipeline as a reusable skill.</span></li>
-            <li><strong>GitHub</strong><span>Published as a public repo with its limitations written down.</span></li>
+            <li><strong>Python</strong><span>Signal detection, scoring and qualification.</span></li>
+            <li><strong>treg APIs</strong><span>Maps, reviews, contacts and email verification.</span></li>
+            <li><strong>Claude Code</strong><span>Used to build and run the pipeline.</span></li>
           </ul>
+          <p style="margin-top:18px;"><a href="https://github.com/asuka-ship-it/gtm-engineering-portfolio" target="_blank" rel="noopener" class="btn btn-primary">View code on GitHub &nearr;</a></p>
         </aside>
-      </div>
-      <h2 class="case-h2 case-h2--wide">What it produced</h2>
-      <div class="shot-stack">
-        <img src="assets/screens/lead-scraper-pipeline-gate.png" alt="Diagram: the seven-stage Lead Scraper pipeline, and why the verification gate exists" loading="lazy">
-        <div class="shot-caption">Pipeline diagram. The two gate stages are the ones that mattered: of six &ldquo;contacts&rdquo; the enrichment tool returned across 18 companies, manual review found two real people, and every guessed address had been marked verified.</div>
-      </div>
-      <div class="page-cta">
-        <div class="page-cta-copy">
-          <div class="page-cta-kicker">Available for GTM systems work</div>
-          <div class="page-cta-title">Want this built on your data?</div>
-          <p>I can map the bottleneck, define the data flow, and build the automation from enrichment through activation.</p>
-        </div>
-        <div class="page-cta-actions">
-          <a href="mailto:lybanadeem7@gmail.com" class="btn btn-primary">Email me &rarr;</a>
-          <a href="https://www.linkedin.com/in/lyba-nadeem-gtme/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</div>
-
-<div class="page" id="page-case-02">
-  <header class="page-head">
-    <div class="wrap">
-      <a href="#workflows" onclick="showPage('workflows'); return false;" class="page-nav-back">&larr; All case studies</a>
-      <div class="eyebrow">CASE STUDY / 03 &middot; MULTI-SIGNAL SCORING + AI ARK ENRICHMENT</div>
-      <h1 class="page-title">GTM Signal Stack</h1>
-      <p class="page-sub">Most outbound lists start with a company name and a guess. This one starts with a live signal: companies actively hiring for GTM Engineer or RevOps roles, sourced straight from Greenhouse, Lever and Ashby, not LinkedIn scraping.</p>
-    </div>
-  </header>
-  <section>
-    <div class="wrap" style="padding-bottom:72px;">
-      <div class="kpi-band" aria-label="Results at a glance">
-        <div class="kpi"><strong>50</strong><span>Companies scored, zero cost</span></div>
-        <div class="kpi"><strong>5</strong><span>AI Ark-enriched, real firmographics</span></div>
-        <div class="kpi"><strong>7</strong><span>Fully personalized, verified contacts</span></div>
-      </div>
-      <div class="case-detail-grid">
-        <div class="case-detail-main">
-          <h2 class="case-h2">How I built it</h2>
-          <ul class="case-bullets">
-            <li>Sourced companies hiring for GTM Engineer or RevOps roles straight from Greenhouse, Lever and Ashby job boards.</li>
-            <li>Scored every company for free with a formula that reads its own job description for stack mentions like Clay, Salesforce and HubSpot.</li>
-            <li>Spent no enrichment credit at all until after the scoring pass had ranked the list.</li>
-            <li>Moved only the top scorers into AI Ark for firmographics and growth signals.</li>
-            <li>Generated personalized first liners, subject lines and full email bodies from the real signal data, not a template.</li>
-            <li>Hit a constraint: AI Ark&rsquo;s structured API needed Clay&rsquo;s paid HTTP column. Rather than upgrade, searched AI Ark&rsquo;s own UI for the shortlist, exported the results and merged them back into Clay by hand. This smaller manual step that kept the whole pipeline on free tools without losing the data.</li>
-          </ul>
-        </div>
-        <aside class="case-detail-side">
-          <h2 class="case-h2">Tools involved</h2>
-          <ul class="tool-bullets">
-            <li><strong>Clay</strong><span>The scoring formula, the people lookup and the personalization columns.</span></li>
-            <li><strong>AI Ark</strong><span>Firmographics and growth signals for the shortlisted companies only.</span></li>
-            <li><strong>Greenhouse / Lever / Ashby</strong><span>The hiring signal itself, straight from the source.</span></li>
-          </ul>
-        </aside>
-      </div>
-      <h2 class="case-h2 case-h2--wide">What it produced</h2>
-      <div class="shot-stack">
-        <img src="assets/screens/signal-list-table-with-free-formula-score-column-and.jpg" alt="Signal_List table with free formula Score column and Industry, sorted highest to lowest" loading="lazy">
-        <div class="shot-caption">50 companies scored for free by a formula reading each job posting for stack mentions, before any paid enrichment runs</div>
-        <img src="assets/screens/signal-list-table-with-ai-ark-firmographics-merged-i.jpg" alt="Signal_List table with AI Ark firmographics merged in: Employee Size, Location, Growth Signal, Funding" loading="lazy">
-        <div class="shot-caption">AI Ark&rsquo;s firmographics and growth signals written straight into the same Clay table as the job-signal data</div>
-        <img src="assets/screens/ai-ark-exports-page-showing-the-exported-company-rec.jpg" alt="AI Ark Exports page showing the exported company records, downloadable as CSV" loading="lazy">
-        <div class="shot-caption">Every enriched company exported from AI Ark as a clean, traceable CSV record</div>
-        <img src="assets/screens/clay-table-running-find-people-at-company-resolving.jpg" alt="Clay table running Find people at company, resolving 10 contacts per shortlisted company" loading="lazy">
-        <div class="shot-caption">Contacts resolved per company, then carried into work email lookup and verification</div>
-        <img src="assets/screens/clay-people-table-with-work-email-company-data-perso.jpg" alt="Clay People table with Work Email, Company Data, Personalized Opener, email_body, and Email Subject Line all filled" loading="lazy">
-        <div class="shot-caption">Verified work emails alongside AI-generated first liners, subject lines and full email bodies, each referencing the real signal pulled earlier</div>
-      </div>
-      <div class="page-cta">
-        <div class="page-cta-copy">
-          <div class="page-cta-kicker">Available for GTM systems work</div>
-          <div class="page-cta-title">Want this built on your data?</div>
-          <p>I can map the bottleneck, define the data flow, and build the automation from enrichment through activation.</p>
-        </div>
-        <div class="page-cta-actions">
-          <a href="mailto:lybanadeem7@gmail.com" class="btn btn-primary">Email me &rarr;</a>
-          <a href="https://www.linkedin.com/in/lyba-nadeem-gtme/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-        </div>
       </div>
     </div>
   </section>
@@ -1460,7 +1333,7 @@ Muddsar</div>
   <header class="page-head">
     <div class="wrap">
       <a href="#workflows" onclick="showPage('workflows'); return false;" class="page-nav-back">&larr; All case studies</a>
-      <div class="eyebrow">CASE STUDY / 04 &middot; WATERFALL ENRICHMENT</div>
+      <div class="eyebrow">CASE STUDY / 03 &middot; WATERFALL ENRICHMENT</div>
       <h1 class="page-title">Caffinity: 6-layer email waterfall</h1>
       <p class="page-sub">Instead of stopping at &ldquo;no email found,&rdquo; this table cascades every contact through six alternating find + verify layers, trying a new data provider each time the previous one misses, until a valid work email is confirmed or every option is exhausted.</p>
     </div>
@@ -1514,57 +1387,48 @@ Muddsar</div>
   </section>
 </div>
 
-<div class="page" id="page-case-05">
+<div class="page" id="page-agents">
   <header class="page-head">
     <div class="wrap">
-      <a href="#workflows" onclick="showPage('workflows'); return false;" class="page-nav-back">&larr; All case studies</a>
-      <div class="eyebrow">CASE STUDY / 05 &middot; AI PERSONALIZATION PIPELINE</div>
-      <h1 class="page-title">Rivi: fully personalized email</h1>
-      <p class="page-sub">The final stage of the pipeline: for every contact at Rivi, the table generates an AI company summary, segments the account, then writes a personalized first line, greeting and full email body, tailored per person, not templated.</p>
+      <a href="#home" onclick="showPage('home'); return false;" class="page-nav-back">&larr; Back to home</a>
+      <div class="eyebrow">AI AGENTS</div>
+      <h1 class="page-title">Agents that do the repetitive GTM work.</h1>
+      <p class="page-sub">Personal builds, not client work. Each one names the problem it solves and what it has been tested on.</p>
     </div>
   </header>
   <section>
     <div class="wrap" style="padding-bottom:72px;">
-      <div class="kpi-band" aria-label="Results at a glance">
-        <div class="kpi"><strong>72</strong><span>Contacts in table</span></div>
-        <div class="kpi"><strong>100%</strong><span>Work emails found</span></div>
-        <div class="kpi"><strong>3</strong><span>Personalized fields per lead</span></div>
-      </div>
-      <div class="case-detail-grid">
-        <div class="case-detail-main">
-          <h2 class="case-h2">How I built it</h2>
-          <ul class="case-bullets">
-            <li>Generated an AI company summary for every contact in the table.</li>
-            <li>Segmented each account (Rivi lands as SMB) so the message matches the company size.</li>
-            <li>Wrote a personalized first line, greeting and full email body per person, not from a template.</li>
-            <li>Mapped campaign-ready rows for CRM sync and controlled sequencer activation.</li>
-          </ul>
+      <div class="case-list">
+      <article class="case-tile">
+        <div class="case-tile-shot"><a href="assets/agents/reply-triage-agent.png" target="_blank" rel="noopener"><img src="assets/agents/reply-triage-agent.png" alt="Reply Triage Agent workflow in n8n" loading="lazy"></a></div>
+        <div class="case-tile-body">
+          <div class="case-tile-num">AGENT / 01</div>
+          <h3 class="case-tile-title">Reply Triage Agent</h3>
+          <p class="case-tile-sub">Sorts cold email replies and alerts on interest.</p>
+          <ul class="case-bullets"><li>Six reply categories</li><li>Positive replies go to Slack</li><li>Opt-outs are flagged do-not-contact</li></ul>
+          <p class="case-tile-sub">Built in n8n. Rule-based, tested on sample replies.</p>
         </div>
-        <aside class="case-detail-side">
-          <h2 class="case-h2">Tools involved</h2>
-          <ul class="tool-bullets">
-            <li><strong>Clay</strong><span>Company summary, segmentation and the three generated message fields.</span></li>
-            <li><strong>CRM + sequencer</strong><span>The activation layer the finished rows are mapped into.</span></li>
-          </ul>
-        </aside>
-      </div>
-      <h2 class="case-h2 case-h2--wide">What it produced</h2>
-      <div class="shot-stack">
-        <img src="assets/screens/rivi-people-table-with-company-and-contact-fields.jpg" alt="Rivi people table with company and contact fields" loading="lazy">
-        <div class="shot-caption">Contact list pulled from Rivi (Software Development, 11-50 employees)</div>
-        <img src="assets/screens/rivi-table-with-personalized-email-fields-ready-to-s.jpg" alt="Rivi table with personalized email fields ready to send" loading="lazy">
-        <div class="shot-caption">AI company summary &rarr; segment &rarr; personalized first line, greeting and full email body</div>
-      </div>
-      <div class="page-cta">
-        <div class="page-cta-copy">
-          <div class="page-cta-kicker">Available for GTM systems work</div>
-          <div class="page-cta-title">Want this built on your data?</div>
-          <p>I can map the bottleneck, define the data flow, and build the automation from enrichment through activation.</p>
+      </article>
+      <article class="case-tile">
+        <div class="case-tile-body">
+          <div class="case-tile-num">AGENT / 02 &middot; CODE ON GITHUB</div>
+          <h3 class="case-tile-title">Inquiry Leak Auditor</h3>
+          <p class="case-tile-sub">Problem: a business can lose customers because reaching it is awkward.</p>
+          <ul class="case-bullets"><li>Checks a website for form, booking, chat, call and reply-time gaps</li><li>Produces a score and a one-page report</li><li>Claude Code confirms the gaps and drafts the outreach email</li></ul>
+          <p class="case-tile-sub">First version. Some websites block automated reads.</p>
+          <p style="margin-top:14px;"><a class="btn btn-primary" href="https://github.com/asuka-ship-it/gtm-engineering-portfolio/tree/main/project-2-inquiry-leak-auditor" target="_blank" rel="noopener">View code &nearr;</a></p>
         </div>
-        <div class="page-cta-actions">
-          <a href="mailto:lybanadeem7@gmail.com" class="btn btn-primary">Email me &rarr;</a>
-          <a href="https://www.linkedin.com/in/lyba-nadeem-gtme/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+      </article>
+      <article class="case-tile">
+        <div class="case-tile-body">
+          <div class="case-tile-num">AGENT / 03 &middot; CODE ON GITHUB</div>
+          <h3 class="case-tile-title">Campaign Doctor</h3>
+          <p class="case-tile-sub">Problem: a cold email campaign underperforms and it is unclear what to fix first.</p>
+          <ul class="case-bullets"><li>Checks list, sending, message and follow-up in that order</li><li>Shows the number behind each finding</li><li>Claude Code explains it and rewrites the weak part</li></ul>
+          <p class="case-tile-sub">First version. Rule-of-thumb limits, tested on made-up data.</p>
+          <p style="margin-top:14px;"><a class="btn btn-primary" href="https://github.com/asuka-ship-it/gtm-engineering-portfolio/tree/main/project-3-campaign-doctor" target="_blank" rel="noopener">View code &nearr;</a></p>
         </div>
+      </article>
       </div>
     </div>
   </section>
@@ -1672,7 +1536,7 @@ Muddsar</div>
     document.getElementById('page-' + name).classList.add('active');
     var navName = /^case-\d{2}$/.test(name) ? 'workflows' : name;
     setActiveNav(navLink || document.querySelector('.navlinks a[data-page="' + navName + '"]'));
-    setBrandContext(name === 'workflows' ? 'CASE STUDIES' : name === 'walkthrough' ? 'BUILD NOTES' : /^case-\d{2}$/.test(name) ? 'CASE STUDY' : 'GTM SYSTEMS');
+    setBrandContext(name === 'workflows' ? 'CASE STUDIES' : name === 'agents' ? 'AI AGENTS' : name === 'walkthrough' ? 'BUILD NOTES' : /^case-\d{2}$/.test(name) ? 'CASE STUDY' : 'GTM SYSTEMS');
     if(updateHistory !== false && window.location.hash !== '#' + name){
       history.pushState({page:name}, '', '#' + name);
     }
@@ -1696,7 +1560,7 @@ Muddsar</div>
 
   function routeFromLocation(){
     var route = window.location.hash.replace('#', '');
-    if(route === 'workflows' || route === 'walkthrough' || /^case-\d{2}$/.test(route)){
+    if(route === 'workflows' || route === 'agents' || route === 'walkthrough' || /^case-\d{2}$/.test(route)){
       showPage(route, document.querySelector('.navlinks a[data-page="' + route + '"]'), false);
       return;
     }
@@ -1763,7 +1627,6 @@ Muddsar</div>
       {element:document.querySelector('header.hero'),nav:'home',context:'GTM SYSTEMS'},
       {element:document.getElementById('introduction'),nav:'',context:'INTRODUCTION'},
       {element:document.getElementById('work'),nav:'workflows',context:'CASE STUDIES'},
-      {element:document.getElementById('engineering'),nav:'',context:'RELIABILITY'},
       {element:document.getElementById('walkthrough-preview'),nav:'walkthrough',context:'BUILD NOTES'},
       {element:document.getElementById('experience'),nav:'experience',context:'EXPERIENCE'},
       {element:document.getElementById('about'),nav:'about',context:'ABOUT'}
